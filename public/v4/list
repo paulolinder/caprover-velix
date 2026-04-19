@@ -1,0 +1,11 @@
+{
+  "oneClickApps": [
+    {
+      "name": "velix-api",
+      "displayName": "Velix API",
+      "description": "Self-hosted WhatsApp API with multi-instance support, webhooks, n8n node, and Chatwoot integration.",
+      "isOfficial": "true",
+      "logoUrl": "velix-api.png"
+    }
+  ]
+}
